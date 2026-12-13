@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="38" viewBox="0 0 148 38" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Contact Me">
+  <title>Contact Me</title>
+  <style>
+    svg{color:#82c4ff}
+    rect.panel{fill:#161e29;stroke:#334154}
+    text{fill:#e2ebf5} .link{stroke:#8b9db2}
+    @media (prefers-color-scheme:light){
+      svg{color:#196cb8}
+      rect.panel{fill:#f6f8fb;stroke:#d7dfe9}
+      text{fill:#253649} .link{stroke:#617287}
+    }
+    @media(max-width:128px){.link{display:none} text{font-size:15px;transform:translateX(7px)}}
+  </style>
+  <rect class="panel" x=".5" y=".5" width="147" height="37" rx="8"/>
+  <g fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="currentColor" transform="translate(13 10) scale(.9)"><rect x="1.5" y="3.5" width="17" height="13" rx="2.5"/><path d="m2 5 7 5.2q1 .8 2 0L18 5"/></g>
+    <path class="link" stroke-width="1.35" d="m126 23 8-8m-7 0h7v7"/>
+  </g>
+  <text x="77" y="24" font-family="'Segoe UI',Arial,sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">Contact Me</text>
+</svg>

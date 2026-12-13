@@ -3,46 +3,73 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Nunito&amp;weight=600&amp;size=22&amp;duration=3600&amp;pause=1400&amp;color=3B91C8&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=52&amp;lines=Dream+of+building+AI+agents+that+can+be+trusted+with+real+work." alt="Dream of building AI agents that can be trusted with real work." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/signature-static.svg">
+    <img src="./assets/profile/signature.svg" alt="Dream of building agents that learn from experience.">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Class%20of-2028-2563eb?style=for-the-badge" alt="2028 届在校生" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Agent-0f766e?style=for-the-badge" alt="专注 AI Agent" />
-  <a href="mailto:m5a5@163.com"><img src="https://img.shields.io/badge/EMAIL-m5a5%40163.com-e85d4a?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=b83d35" alt="Email: m5a5@163.com" /></a>
+  <img src="./assets/profile/class.svg" alt="2028 届在校生" />
+  <img src="./assets/profile/focus.svg" alt="专注 AI Agent" />
+  <a href="mailto:m5a5@163.com"><img src="./assets/profile/email.svg" alt="Email: m5a5@163.com" /></a>
 </p>
 
 ## 👋 关于我
 
-你好，我是 **ydflow**，一名 **2028 届本科生**，目前正在寻找 **AI Agent 开发相关实习**。
+你好，我是 **ydflow**，2028 届本科生，正在寻找 **AI Agent 开发实习**。欢迎通过 [m5a5@163.com](mailto:m5a5@163.com) 联系我。
 
-我关注 **Agent Memory、评测与自进化 Agent**：记忆如何可靠写入、召回和更新，失败如何通过 Trace / Eval 复现，反馈如何证明下一轮行动确实更好。我在个人项目和已合并的上游 PR 中实践记忆召回、离线评测与执行可靠性，也持续跟进 RSI 的研究进展。在项目 [Trail · 研迹（正式版）](https://github.com/ydflow/Trail) 与 [研迹 · ResearchTrail（先行版）](https://github.com/ydflow/research-trail) 中，我已接入并探索双 Harness 架构，通过比较不同执行路径，为后续研究基于评测反馈的递归自我改进做准备。近期，我也在研究 **CMA-ES 与离散组合搜索**，探索如何生成候选策略、利用评测反馈调整搜索，并验证每轮改进是否有效。
+我关注 **Agent 记忆、评测与自我改进**。一段经验该在什么时候被记住？当 Agent 再次遇到同类任务，怎样验证这段记忆真的帮到了它？
 
-我也探索 **AI 数字人**的交互与记忆表达，并将金融研究兴趣落实在本地 AI 投资研究工作台「研迹」。欢迎通过 [邮箱](mailto:m5a5@163.com) 交流。
+我在 [Trail](https://github.com/ydflow/Trail) 和 [ResearchTrail](https://github.com/ydflow/research-trail) 中接入了两套 Harness，比较不同的执行路径。围绕 **递归自我改进（RSI）**，我正在研究如何用 CMA-ES 和离散组合搜索生成候选策略，再通过离线评测检验改进。
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/agent-loop-static.svg">
+    <img src="./assets/profile/agent-loop.svg" width="100%" alt="研究方向示意：记忆 → 推理 → 行动 → 评测 → 反馈 → 记忆">
+  </picture>
+</p>
+
+金融研究是我做「研迹」的起点。业余时间，我也在探索 **AI 数字人** 如何保留一个人的故事、记忆和表达习惯。
 
 🌱 我持续为腾讯 WeKnora、TeamAI、OpenViking 和 AgentScope 等开源项目贡献代码，围绕 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**，探索如何让 Agent 从历史经验中持续改进。
 
-[![已合并 PR：170](https://img.shields.io/badge/MERGED%20PRs-170-2ea44f?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
-[![上游仓库：11](https://img.shields.io/badge/UPSTREAM%20REPOS-11-397ac4?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
-[![开放中 PR：79](https://img.shields.io/badge/OPEN%20PRs-79-168b83?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Aopen+-user%3Aydflow+is%3Apublic&type=pullrequests)
+<!-- profile:stats -->
 
-腾讯 **132** · 阿里 **7** · 字节 **4** · AI 开源社区 **27**　<sub>截至 2026-12-06 · 公开上游仓库</sub>
+<a href="https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&amp;type=pullrequests"><img src="./assets/profile/merged.svg" alt="已合并 PR 178"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&amp;type=pullrequests"><img src="./assets/profile/repos.svg" alt="上游仓库 11"></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Aopen+-user%3Aydflow+is%3Apublic&amp;type=pullrequests"><img src="./assets/profile/open.svg" alt="开放中 PR 80"></a>
+
+腾讯 **140** · 阿里 **7** · 字节 **4** · AI 开源社区 **27**　<sub>截至 2026-12-13 · 公开上游仓库</sub>
+
+<details>
+<summary><b>📈 查看 GitHub 活跃度</b></summary>
+
+近 90 天 · **1,561** 次贡献 · **87** 天活跃 · **178** 个上游 PR 合并
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/activity-static.svg">
+  <img src="./assets/profile/activity.svg" width="100%" alt="近 90 天贡献日历与每周上游 PR 合并数">
+</picture>
+
+<sub>2026-09-15 至 2026-12-13 · 贡献数取自 [GitHub 公开日历](https://github.com/ydflow?tab=overview)。合并数按 UTC 分组，首列 6 天，其余每列 7 天。</sub>
+
+</details>
+
+<!-- /profile:stats -->
 
 ## 🛠️ 技术与创作工具
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react&amp;theme=dark&amp;perline=4" alt="TypeScript, JavaScript, Python, React" />
-  <img src="https://skillicons.dev/icons?i=nodejs,vite,git,github&amp;theme=dark&amp;perline=4" alt="Node.js, Vite, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nodejs,vite,git,github&amp;theme=dark&amp;perline=8" width="396" alt="TypeScript, JavaScript, Python, React, Node.js, Vite, Git, GitHub">
 </p>
 <p align="center">
-  <img src="./tech-icons/FastAPI.svg" width="48" height="48" alt="FastAPI" title="FastAPI" />
-  <img src="./tech-icons/SQLite.svg" width="48" height="48" alt="SQLite" title="SQLite" />
-  <img src="./tech-icons/Electron.svg" width="48" height="48" alt="Electron" title="Electron" />
-  <img src="./3ds-max-icon.svg" width="48" height="48" alt="3ds Max" title="3ds Max" />
-  <img src="./tech-icons/Premiere.svg" width="48" height="48" alt="Premiere Pro" title="Premiere Pro" />
+  <img src="./tech-icons/FastAPI.svg" width="43" alt="FastAPI" title="FastAPI">&nbsp;
+  <img src="./tech-icons/SQLite.svg" width="43" alt="SQLite" title="SQLite">&nbsp;
+  <img src="./tech-icons/Electron.svg" width="43" alt="Electron" title="Electron">&nbsp;
+  <img src="./3ds-max-icon.svg" width="43" alt="3ds Max" title="3ds Max">&nbsp;
+  <img src="./tech-icons/Premiere.svg" width="43" alt="Premiere Pro" title="Premiere Pro">
 </p>
-
----
 
 ## 🔧 上游贡献 · 已合并
 
@@ -87,20 +114,31 @@
 
 </details>
 
-## 项目实践
+## 🚀 项目实践
 
-- **[Trail · 研迹（正式版）](https://github.com/ydflow/Trail)** — 已发布 Windows Beta 安装版与便携版的本地优先 AI 投资研究工作台；整合行情与 K 线、Agent 深度研究、证据溯源和投资逻辑复核，并以持久会话、断点恢复和离线评测检验研究流程。[![M8ven Verified](https://m8ven.ai/badge/mcp/ydflow-pi-native-crm-18xtoi?variant=verified&v=c334140390afdc95a4f966bb79065c7a)](https://m8ven.ai/mcp/ydflow-pi-native-crm-18xtoi?s=readme)
-- **[Pi Native CRM · Agent 原生 CRM](https://github.com/ydflow/pi-native-crm)** — 团队内部研发的 CRM 工作台；作为核心开发者之一，负责 Agent 受控执行链路，包括 CRM 工具授权、Pi/Harness 运行、持久 Worker 恢复及证据与 Eval 核验，使业务读写有边界、可追溯。
-- **[研迹 · ResearchTrail（先行版）](https://github.com/ydflow/research-trail)** — 已发布 Windows v1.0.0 的本地 AI 投资研究工作台；使用py自研harness架构并且接入离线pi-agent-core架构，双harness为后续RSI递归自我进化做准备比较两者的区别 供自己学习与深层次理解，接入热力图等测试功能，为研迹正式版开发做测试。研迹正式版也已接入双harness。
+**[Trail · 研迹（正式版）](https://github.com/ydflow/Trail)**　<sub>投资研究 · 跨会话记忆</sub><br>
+本地优先的投资研究工作台。围绕同一支股票，Agent 可以在新会话中召回分析口径和待查问题，并把研究结论关联到原始证据。已发布 Windows Beta。[![M8ven Verified](https://m8ven.ai/badge/mcp/ydflow-pi-native-crm-18xtoi?variant=verified&v=c334140390afdc95a4f966bb79065c7a)](https://m8ven.ai/mcp/ydflow-pi-native-crm-18xtoi?s=readme)
+
+**[Pi Native CRM](https://github.com/ydflow/pi-native-crm)**　<sub>工具授权 · 长任务恢复</sub><br>
+面向跨境销售的团队项目。我负责 Agent 的工具授权、执行与故障恢复，让报告中的结论可追溯，对客操作需单独确认。
+
+**[ResearchTrail · 研迹（先行版）](https://github.com/ydflow/research-trail)**　<sub>双 Harness · 离线评测</sub><br>
+用自研 Python Harness 和 Pi Agent Core 对比执行路径。通过 [12 个离线案例](https://github.com/ydflow/research-trail/pull/21) 记录工具调用轨迹、保存评测基线，复现异常与恢复过程。
+
+<details>
+<summary><b>查看更多个人项目（4）</b></summary>
+
 - **[故障智巡 · Incident Response Agent](https://github.com/ydflow/incident-response-agent)** — 线上服务故障调查与模拟处置平台；在本地受控演示中只读取证、引用证据诊断，通过审批门控与事件回放记录决策；尚未接入生产处置。
 - **[剪映自动化 Skill · Reliable Edition](https://github.com/ydflow/jianying-editor-skill-reliable)** — 在 [上游项目](https://github.com/luoluoluo22/jianying-editor-skill) 基础上的可靠性增强：草稿备份、只读诊断、版本预检、媒体保真与真实 MP4 转码。
 - **[AI Digital Human](https://github.com/ydflow/cyber-girlfriend-16gb)** — 支持自定义角色的逐轮语音数字人原型；串联云端语音与对话服务、本地口型和表情视频生成。
 - **[日序 · 每天都有安排](https://github.com/ydflow/rixu-miniprogram-open)** — 开发中的本地优先微信原生 TypeScript 日程小程序；支持事项、日历与专注，可选 CloudBase 同步。
 
+</details>
+
 ---
 
 <p align="center">
-  <a href="https://github.com/search?q=type%3Apr+author%3Aydflow+is%3Amerged&amp;type=pullrequests"><img src="./footer-merged-v3.svg" width="188" height="56" alt="已合并 PR" /></a>
-  <a href="https://github.com/search?q=type%3Apr+author%3Aydflow+is%3Aopen&amp;type=pullrequests"><img src="./footer-open-v3.svg" width="188" height="56" alt="开放中的 PR" /></a>
-  <a href="mailto:m5a5@163.com"><img src="./footer-email-v3.svg" width="188" height="56" alt="联系我" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&amp;type=pullrequests"><img src="./assets/profile/nav-merged.svg" width="31%" height="38" alt="已合并的上游 PR"></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Aopen+-user%3Aydflow+is%3Apublic&amp;type=pullrequests"><img src="./assets/profile/nav-open.svg" width="31%" height="38" alt="开放中的上游 PR"></a>
+  <a href="mailto:m5a5@163.com"><img src="./assets/profile/nav-email.svg" width="31%" height="38" alt="联系我"></a>
 </p>

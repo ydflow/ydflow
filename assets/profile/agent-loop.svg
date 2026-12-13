@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 132" width="780" height="132" role="img" aria-labelledby="name">
+  <title id="name">研究方向示意 · 从记忆、推理与行动，到评测反馈，再回到记忆</title>
+  <defs>
+    <linearGradient id="sky">
+      <stop stop-color="#a088f5"/><stop offset=".45" stop-color="#55a4f3"/><stop offset="1" stop-color="#38baa2"/>
+    </linearGradient>
+    <path id="track" pathLength="100" d="M78 57H723a32 32 0 0 1 0 64H57a32 32 0 0 1 0-64Z"/>
+    <path id="arrow" d="m-4-4 4 4-4 4" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="port">
+      <circle r="8" fill="currentColor" opacity=".14"/>
+      <circle r="4" fill="currentColor"/>
+    </g>
+  </defs>
+  <style>
+    svg {color:#2268ac; --ink:#253750; --lilac:#7950c9; --mint:#078476; --dot:#0a77cd}
+    @media (prefers-color-scheme:dark) {
+      svg {color:#79c0ff; --ink:#d9e5f3; --lilac:#bea3ff; --mint:#5ddcc2; --dot:#9edfff}
+    }
+    .memory{color:var(--lilac)}
+    .feedback{color:var(--mint)}
+    text{fill:var(--ink);font:600 16px 'Segoe UI',Arial,sans-serif;text-anchor:middle}
+    .glyph{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    @keyframes light {0%,100%{opacity:1} 6%,94%{opacity:.15}}
+    .pulse{fill:currentColor;opacity:.15;animation:light 10s linear infinite}
+    .flow{fill:none;stroke:var(--dot);stroke-linecap:round;stroke-dasharray:.01 99.99;animation:travel 10s linear infinite}
+    @keyframes travel{to{stroke-dashoffset:-100}}
+    @media (max-width:560px){text{font-size:23px} .glyph{stroke-width:2.3}}
+  </style>
+  <use href="#track" fill="none" stroke="url(#sky)" stroke-width="1.4" opacity=".53"/>
+  <g stroke="currentColor" opacity=".74">
+    <use href="#arrow" x="158" y="57" class="memory"/>
+    <use href="#arrow" x="314" y="57"/>
+    <use href="#arrow" x="470" y="57"/>
+    <use href="#arrow" x="626" y="57" class="feedback"/>
+    <use href="#arrow" transform="translate(389 121) rotate(180)"/>
+  </g>
+  <g transform="translate(78 57)" class="memory">
+    <use href="#port"/><circle class="pulse" r="14" fill-opacity=".22"/>
+    <g class="glyph" transform="translate(0 -32)">
+      <path d="m0-12 14 7L0 2l-14-7zM-14 1l14 7 14-7M-14 7l14 7 14-7"/>
+    </g>
+    <text y="36">Memory</text>
+  </g>
+  <g transform="translate(234 57)">
+    <use href="#port"/><circle class="pulse" style="animation-delay:-8.98s" r="14" fill-opacity=".22"/>
+    <g class="glyph" transform="translate(0 -31)">
+      <circle cx="-9" cy="-9" r="3.5"/><circle cx="9" cy="-9" r="3.5"/>
+      <circle cy="10" r="3.5"/><path d="M-9-5.5V-4Q-9 1-4 1H4Q9 1 9-4V-5.5M0 1v5.5"/>
+    </g>
+    <text y="36">Reasoning</text>
+  </g>
+  <g transform="translate(390 57)">
+    <use href="#port"/><circle class="pulse" style="animation-delay:-7.96s" r="14" fill-opacity=".22"/>
+    <g class="glyph" transform="translate(0 -31)">
+      <path d="M-10-8h20a3 3 0 0 1 3 3V8a3 3 0 0 1-3 3h-20a3 3 0 0 1-3-3V-5a3 3 0 0 1 3-3ZM-7-2l4 4-4 4m7 0h6"/>
+    </g>
+    <text y="36">Action</text>
+  </g>
+  <g transform="translate(546 57)" class="feedback">
+    <use href="#port"/><circle class="pulse" style="animation-delay:-6.94s" r="14" fill-opacity=".22"/>
+    <g class="glyph" transform="translate(0 -31)">
+      <circle r="12"/><path d="m-6 0 4 4 8-9"/>
+    </g>
+    <text y="36">Evaluation</text>
+  </g>
+  <g transform="translate(702 57)" class="feedback">
+    <use href="#port"/><circle class="pulse" style="animation-delay:-5.93s" r="14" fill-opacity=".22"/>
+    <g class="glyph" transform="translate(0 -31)">
+      <path d="M-11-2A11.4 11.4 0 0 1 9-7l2 3m0-8v8H3M11 2A11.4 11.4 0 0 1-9 7l-2-3m0 8v-8h8"/>
+    </g>
+    <text y="36">Feedback</text>
+  </g>
+  <g class="flow">
+    <use href="#track" opacity=".18" stroke-width="17"/>
+    <use href="#track" stroke-width="6"/>
+  </g>
+</svg>

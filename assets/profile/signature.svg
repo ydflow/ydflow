@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="47" viewBox="0 0 660 47" role="img" aria-label="Dream of building agents that learn from experience.">
+  <title>Dream of building agents that learn from experience.</title>
+  <style>
+    text{fill:#3b91c8;font:600 22px "Nunito","Segoe UI",Arial,sans-serif}
+    @media(prefers-color-scheme:light){text{fill:#186fa8}}
+    @keyframes type{
+      0%{transform:scaleX(0)}
+      59%,100%{transform:scaleX(1)}
+    }
+    @keyframes fade{0%,93%{opacity:1}100%{opacity:0}}
+    #window{transform-origin:46px 0;animation:type 6s steps(52,end) infinite}
+    text{animation:fade 6s ease infinite}
+  </style>
+  <defs><clipPath id="show"><rect id="window" x="46" width="568" height="47"/></clipPath></defs>
+  <text x="330" y="31" text-anchor="middle" textLength="562" lengthAdjust="spacingAndGlyphs" clip-path="url(#show)">Dream of building agents that learn from experience.</text>
+</svg>
