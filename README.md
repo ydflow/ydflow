@@ -20,7 +20,7 @@
 
 我也探索 **AI 数字人**的交互与记忆表达，并将金融研究兴趣落实在本地 AI 投资研究工作台「研迹」。欢迎通过 [邮箱](mailto:m5a5@163.com) 交流。
 
-🌱 我持续为腾讯 WeKnora、TeamAI CLI、OpenViking 和 AgentScope 等开源项目贡献代码，围绕 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**，探索如何让 Agent 从历史经验中持续改进。
+🌱 我持续为腾讯 WeKnora、TeamAI、OpenViking 和 AgentScope 等开源项目贡献代码，围绕 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**，探索如何让 Agent 从历史经验中持续改进。
 
 [![已合并 PR：170](https://img.shields.io/badge/MERGED%20PRs-170-2ea44f?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
 [![上游仓库：11](https://img.shields.io/badge/UPSTREAM%20REPOS-11-397ac4?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
