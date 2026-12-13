@@ -3,10 +3,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/signature-static.svg">
-    <img src="./assets/profile/signature.svg" alt="Dream of building agents that learn from experience.">
-  </picture>
+  <img src="./assets/profile/signature.svg" alt="Dream of building agents that learn from experience.">
 </p>
 
 <p align="center">
@@ -24,10 +21,7 @@
 我在 [Trail](https://github.com/ydflow/Trail) 和 [ResearchTrail](https://github.com/ydflow/research-trail) 中接入了两套 Harness，比较不同的执行路径。围绕 **递归自我改进（RSI）**，我正在研究如何用 CMA-ES 和离散组合搜索生成候选策略，再通过离线评测检验改进。
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/agent-loop-static.svg">
-    <img src="./assets/profile/agent-loop.svg" width="100%" alt="研究方向示意：记忆 → 推理 → 行动 → 评测 → 反馈 → 记忆">
-  </picture>
+  <img src="./assets/profile/agent-loop.svg" width="100%" alt="研究方向示意：记忆 → 推理 → 行动 → 评测 → 反馈 → 记忆">
 </p>
 
 金融研究是我做「研迹」的起点。业余时间，我也在探索 **AI 数字人** 如何保留一个人的故事、记忆和表达习惯。
@@ -47,10 +41,7 @@
 
 近 90 天 · **1,561** 次贡献 · **87** 天活跃 · **178** 个上游 PR 合并
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/activity-static.svg">
-  <img src="./assets/profile/activity.svg" width="100%" alt="近 90 天贡献日历与每周上游 PR 合并数">
-</picture>
+<img src="./assets/profile/activity.svg" width="100%" alt="近 90 天贡献日历与每周上游 PR 合并数">
 
 <sub>2026-09-15 至 2026-12-13 · 贡献数取自 [GitHub 公开日历](https://github.com/ydflow?tab=overview)。合并数按 UTC 分组，首列 6 天，其余每列 7 天。</sub>
 

@@ -147,10 +147,7 @@ async function refresh() {
     `${breakdown}　<sub>截至 ${end} · 公开上游仓库</sub>`, '',
     '<details>', '<summary><b>📈 查看 GitHub 活跃度</b></summary>', '',
     `近 90 天 · **${count.toLocaleString('en-US')}** 次贡献 · **${active}** 天活跃 · **${total(weeks)}** 个上游 PR 合并`, '',
-    '<picture>',
-    '  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile/activity-static.svg">',
-    '  <img src="./assets/profile/activity.svg" width="100%" alt="近 90 天贡献日历与每周上游 PR 合并数">',
-    '</picture>', '',
+    '<img src="./assets/profile/activity.svg" width="100%" alt="近 90 天贡献日历与每周上游 PR 合并数">', '',
     `<sub>${days[0].date} 至 ${end} · 贡献数取自 [GitHub 公开日历](https://github.com/ydflow?tab=overview)。合并数按 UTC 分组，首列 6 天，其余每列 7 天。</sub>`, '',
     '</details>',
   ];
@@ -165,10 +162,6 @@ async function refresh() {
     repos: badge('UPSTREAM REPOS', 150.5, repos, '397ac4'),
     open: badge('OPEN PRS', 102, open, '168b83'),
   };
-  const loop = readFileSync(new URL('assets/profile/agent-loop.svg',root),'utf8');
-  for (const [name, svg] of [['agent-loop', loop], ['activity', output.activity]]) {
-    output[name+'-static'] = svg.replace('</style>', '  .snake,.pulse,.flow{display:none;animation:none}\n  </style>');
-  }
   for (const [name, svg] of Object.entries(output)) writeFileSync(new URL('assets/profile/'+name+'.svg',root), svg);
   writeFileSync(file,readme.slice(0, readme.indexOf(start)+start.length)+'\n\n'+rows.join('\n')+'\n\n'+readme.slice(readme.indexOf(stop)));
   console.log({end, count, active, ...stats});
