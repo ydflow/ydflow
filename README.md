@@ -20,7 +20,7 @@
 
 我也探索 **AI 数字人**的交互与记忆表达，并将金融研究兴趣落实在本地 AI 投资研究工作台「研迹」。欢迎通过 [邮箱](mailto:m5a5@163.com) 交流。
 
-🌱 我也持续参与开源协作，在 Agent 工程实践中打磨可靠性与工具链。
+🌱 我持续为腾讯 WeKnora、TeamAI CLI、OpenViking 和 AgentScope 等开源项目贡献代码，围绕 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**，探索如何让 Agent 从历史经验中持续改进。
 
 [![已合并 PR：170](https://img.shields.io/badge/MERGED%20PRs-170-2ea44f?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
 [![上游仓库：11](https://img.shields.io/badge/UPSTREAM%20REPOS-11-397ac4?style=for-the-badge&labelColor=25364a&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+author%3Aydflow+is%3Amerged+-user%3Aydflow+is%3Apublic&type=pullrequests)
@@ -49,26 +49,26 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      🛡️ <strong>权限与安全</strong><br>
-      修复工具权限误判、知识库检索范围扩大和文件写入边界问题。<br>
-      <a href="https://github.com/agentscope-ai/agentscope/pull/2883">AgentScope #2883</a> · <a href="https://github.com/Tencent/WeKnora/pull/4773">WeKnora #4773</a> · <a href="https://github.com/Tencent/teamai-cli/pull/1425">TeamAI #1425</a>
+      🧠 <strong>Agent Memory · 记忆与召回</strong><br>
+      区分长期记忆读取失败与无匹配结果，统一跨来源召回评分尺度，按知识域隔离 IDF 统计。<br>
+      <a href="https://github.com/Tencent/WeKnora/pull/6799">WeKnora #6799</a> · <a href="https://github.com/Tencent/teamai-cli/pull/891">TeamAI #891</a> · <a href="https://github.com/Tencent/teamai-cli/pull/902">#902</a>
     </td>
     <td width="50%" valign="top">
-      🧠 <strong>上下文与记忆</strong><br>
-      处理长任务上下文压缩中的对话丢失和摘要截断，并改进知识召回。<br>
-      <a href="https://github.com/Tencent/WeKnora/pull/4672">WeKnora #4672</a> · <a href="https://github.com/Tencent/WeKnora/pull/4681">#4681</a> · <a href="https://github.com/Tencent/teamai-cli/pull/891">TeamAI #891</a>
+      📊 <strong>Trace & Evaluation · 追踪与验证</strong><br>
+      让 Langfuse 记录模型流式调用失败，保留验证重试时的多模态目标，修正记忆中的工具失败状态。<br>
+      <a href="https://github.com/Tencent/WeKnora/pull/4875">WeKnora #4875</a> · <a href="https://github.com/agentscope-ai/agentscope/pull/2860">AgentScope #2860</a> · <a href="https://github.com/volcengine/OpenViking/pull/7774">OpenViking #7774</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      🔌 <strong>MCP 与工具调用</strong><br>
-      结构化工具结果，修复分页工具遗漏和工具执行的错误反馈<br>
-      <a href="https://github.com/agentscope-ai/agentscope/pull/3389">AgentScope #3389</a> · <a href="https://github.com/alibaba/open-code-review/pull/1770">Open Code Review #1770</a> · <a href="https://github.com/Tencent/teamai-cli/pull/1439">TeamAI #1439</a>
+      🧬 <strong>Feedback · 反馈与知识演化</strong><br>
+      限制正反馈对置信度的影响，修复知识晋升与清理的时间判断，避免负反馈误改团队投票记录。<br>
+      <a href="https://github.com/Tencent/teamai-cli/pull/1256">TeamAI #1256</a> · <a href="https://github.com/Tencent/teamai-cli/pull/1778">#1778</a> · <a href="https://github.com/Tencent/teamai-cli/pull/975">#975</a>
     </td>
     <td width="50%" valign="top">
-      ⚙️ <strong>并发与持久化</strong><br>
-      修复模型并发租约竞争，以及跨进程会话日志相互覆盖的问题。<br>
-      <a href="https://github.com/Tencent/WeKnora/pull/4755">WeKnora #4755</a> · <a href="https://github.com/Tencent/teamai-cli/pull/961">TeamAI #961</a>
+      ⚙️ <strong>Agent Runtime · 执行可靠性</strong><br>
+      修复上下文压缩时的对话丢失，限制摘要失败后的回退文本长度，避免工作流重试时重复执行。<br>
+      <a href="https://github.com/Tencent/WeKnora/pull/5743">WeKnora #5743</a> · <a href="https://github.com/Tencent/WeKnora/pull/4672">#4672</a> · <a href="https://github.com/Tencent/teamai-cli/pull/1992">TeamAI #1992</a>
     </td>
   </tr>
 </table>
@@ -76,7 +76,11 @@
 <details>
 <summary>查看更多已合并的上游贡献</summary>
 
-- **知识召回 · [TeamAI #902](https://github.com/Tencent/teamai-cli/pull/902) / [OpenViking #5312](https://github.com/volcengine/OpenViking/pull/5312)** — 隔离知识域 IDF 统计，并接通 DSH 插件的召回子树排除配置。
+- **权限与安全 · [AgentScope #2883](https://github.com/agentscope-ai/agentscope/pull/2883) / [WeKnora #4773](https://github.com/Tencent/WeKnora/pull/4773) / [TeamAI #1425](https://github.com/Tencent/teamai-cli/pull/1425)** — 修复工具权限误判、知识库检索范围扩大和文件写入边界问题。
+- **上下文压缩 · [WeKnora #4681](https://github.com/Tencent/WeKnora/pull/4681)** — 在压缩对话时识别模型上下文超限信号，避免接受截断的摘要。
+- **MCP 与工具调用 · [AgentScope #3389](https://github.com/agentscope-ai/agentscope/pull/3389) / [Open Code Review #1770](https://github.com/alibaba/open-code-review/pull/1770) / [TeamAI #1439](https://github.com/Tencent/teamai-cli/pull/1439)** — 保留结构化工具结果，补全分页工具列表，报告未完成的注入与移除操作。
+- **并发与持久化 · [WeKnora #4755](https://github.com/Tencent/WeKnora/pull/4755) / [TeamAI #961](https://github.com/Tencent/teamai-cli/pull/961)** — 修复模型并发租约竞争，以及跨进程会话日志相互覆盖的问题。
+- **知识召回 · [OpenViking #5312](https://github.com/volcengine/OpenViking/pull/5312)** — 让 DSH 插件按配置排除指定知识子树。
 - **工具结果反馈 · [WeKnora #4766](https://github.com/Tencent/WeKnora/pull/4766) / [Open Code Review #1773](https://github.com/alibaba/open-code-review/pull/1773)** — 保留模型拒绝文本，并在评论批次全被丢弃时明确报错。
 - **Windows Hook 兼容 · [TeamAI #1451](https://github.com/Tencent/teamai-cli/pull/1451)** — 修复 CodeBuddy 内置 Hook 在 Windows IDE 的 cmd.exe 下静默失效，同时兼容 Git Bash 执行路径。
 - **沙箱 API 分页 · [CubeSandbox #1830](https://github.com/TencentCloud/CubeSandbox/pull/1830)** — 为沙箱列表补上游标分页，并同步 Python、Node、Go SDK 与 Web 前端，避免客户端只读到第一页。
