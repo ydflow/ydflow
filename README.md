@@ -16,17 +16,17 @@
 
 你好，我是 **ydflow**，2028 届本科生。欢迎通过 [m5a5@163.com](mailto:m5a5@163.com) 与我交流。
 
-我关注 **Agent 记忆、评测与自我改进**。一段经验该在什么时候被记住？当 Agent 再次遇到同类任务，怎样验证这段记忆真的帮到了它？
+我关注 **Agent 记忆、评测与自我改进**。当 Agent 再次遇到类似任务，怎么验证过去的经验真的帮到了它？
 
-我在 [Trail](https://github.com/ydflow/Trail) 和 [ResearchTrail](https://github.com/ydflow/research-trail) 中接入了两套 Harness，比较不同的执行路径。围绕 **递归自我改进（RSI）**，我正在研究如何用 CMA-ES 和离散组合搜索生成候选策略，再通过离线评测检验改进。
+我在做 [Trail · 研迹 2.0](https://github.com/ydflow/Trail)，一个本地优先的 AI 投研工作台。在[递归自我改进（RSI）实验](https://github.com/ydflow/Trail#受控-rsi)中，我让 Agent 根据上一轮的评测结果调整财报核查方法，再用同一组案例验证漏查和误判是否减少。
 
 <p align="center">
   <img src="./assets/profile/agent-loop.svg" width="100%" alt="研究方向示意：记忆 → 推理 → 行动 → 评测 → 反馈 → 记忆">
 </p>
 
-金融研究是我做「研迹」的起点。业余时间，我也在探索 **AI 数字人** 如何保留一个人的故事、记忆和表达习惯。
+业余时间，我也在探索 **AI 数字人** 如何保留一个人的故事、记忆和表达习惯。
 
-🌱 我持续为腾讯 WeKnora、TeamAI、OpenViking 和 AgentScope 等开源项目贡献代码，围绕 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**，探索如何让 Agent 从历史经验中持续改进。
+🌱 我持续为腾讯 WeKnora、TeamAI、OpenViking 和 AgentScope 等开源项目贡献代码，关注 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**。
 
 <!-- profile:stats -->
 
@@ -107,14 +107,11 @@
 
 ## 🚀 项目实践
 
-**[Trail · 研迹（正式版）](https://github.com/ydflow/Trail)**　<sub>投资研究 · 跨会话记忆</sub><br>
-本地优先的投资研究工作台。围绕同一支股票，Agent 可以在新会话中召回分析口径和待查问题，并把研究结论关联到原始证据。已发布 Windows Beta。[![M8ven Verified](https://m8ven.ai/badge/mcp/ydflow-pi-native-crm-18xtoi?variant=verified&v=c334140390afdc95a4f966bb79065c7a)](https://m8ven.ai/mcp/ydflow-pi-native-crm-18xtoi?s=readme)
+**[Trail · 研迹 2.0](https://github.com/ydflow/Trail)**　<sub>投资研究 · 受控 RSI</sub><br>
+研究 A 股时，可以从报告引用回到财报原页，复算关键指标，追踪哪些证据改变了判断。补查经验可以保存为规则，用于后续的离线评测。[下载 Windows 正式版](https://github.com/ydflow/Trail/releases/latest)
 
 **[Pi Native CRM](https://github.com/ydflow/pi-native-crm)**　<sub>工具授权 · 长任务恢复</sub><br>
-面向跨境销售的团队项目。我负责 Agent 的工具授权、执行与故障恢复，让报告中的结论可追溯，对客操作需单独确认。
-
-**[ResearchTrail · 研迹（先行版）](https://github.com/ydflow/research-trail)**　<sub>双 Harness · 离线评测</sub><br>
-用自研 Python Harness 和 Pi Agent Core 对比执行路径。通过 [12 个离线案例](https://github.com/ydflow/research-trail/pull/21) 记录工具调用轨迹、保存评测基线，复现异常与恢复过程。
+面向跨境销售的团队项目。我负责 Agent 的工具授权、执行与故障恢复，让报告中的结论可追溯，对客操作需单独确认。 [![M8ven Verified](https://m8ven.ai/badge/mcp/ydflow-pi-native-crm-18xtoi?variant=verified&v=c334140390afdc95a4f966bb79065c7a)](https://m8ven.ai/mcp/ydflow-pi-native-crm-18xtoi?s=readme)
 
 <details>
 <summary><b>查看更多个人项目（4）</b></summary>
